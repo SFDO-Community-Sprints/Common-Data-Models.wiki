@@ -1,6 +1,7 @@
 
 ## Use Case
 ## Entity Relationship Diagram
+## Data Dictionary 
 ## Installation
 ## Customization
 ## Contributing to the Data Model
