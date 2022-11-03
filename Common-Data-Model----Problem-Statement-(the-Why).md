@@ -1,5 +1,5 @@
 ## Problem Statement:
-Nonprofit Organizations (NPOs) use many of the same data structures and models. Due to limited sharing across organizations, NPOs duplicate efforts by creating data models that already exist. Many smaller NPOs are unable to create data models due to lack of expertise, resources, and/or budget.
+Nonprofit Organizations (NPOs) use many of the same data structures and models. Due to limited sharing across organizations, NPOs duplicate efforts by creating data models that already exist. Many smaller NPOs are also unable to create data models due to lack of expertise, resources, and/or budget.
 
 
 ## Why 
