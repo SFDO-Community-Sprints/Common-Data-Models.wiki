@@ -17,7 +17,7 @@ Common Data Models are Open-Source standardized extensible data schemas that inc
 3. An individual on the Common Data Models Team creates Feature Request Issue in Github following the template, capturing some initial requirements while articulating some expectations.
 4. The Feature Request is reviewed by the Common Data Models Team and technical specs are created, adding to the Issue created.
 5. The Feature Request Issue is assigned to an individual or a request is made to the community for support on development of the Feature Request.
-6. The assigned “Developer” will document and articulate their solution as part of their process (Create/Update ERD, Data Dictionary).
+6. The assigned Developer will document and articulate their solution as part of their process (Create/Update ERD, Data Dictionary).
  #### Development Process
 1. Start by creating a new branch from the master branch. Salesforce CLI users will need to do this in Github or Github Desktop.
 Make the appropriate edits and changes in your scratch org
