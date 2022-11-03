@@ -12,8 +12,4 @@
 * Niche 
 * Built-in obsolescence 
 
-Best practices (to fill in / elaborate in the future)
-Avoid excessive number variables
-Minimize relationships 
-Ensure appropriate field types 
-Adaptable 
+
