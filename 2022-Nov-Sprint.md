@@ -18,3 +18,14 @@ Shahrzad (Nina) Motie | Participant | ninamotie | Common Data Model
 * Landed on creating an example CDM focusing on ‘applications’ functionality
 * Began building out GitHub
 * Brainstormed strategies for building greater interest and participation in CDM efforts
+
+# Next Steps
+* Meet monthly to keep the project going
+* Resource building
+* * Blank template
+* * Resource Documents
+* * Generic template
+* Build a proof of concept case — Application
+* Advocate and build awareness
+* * Creating dedicated Trailhead Group
+* * Reaching out to User Groups
