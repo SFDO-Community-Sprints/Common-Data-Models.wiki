@@ -1,10 +1,14 @@
 ## Problem Statement:
-Nonprofit Organizations (NPOs) use many of the same data structures and models. Due to limited sharing across organizations, NPOs duplicate efforts by creating data models that already exist. Many smaller NPOs are also unable to create data models due to lack of expertise, resources, and/or budget.
+* Duplication of effort across Nonprofit Organizations (NPOs): many organizations doing the same thing in terms of data structure and process
+* NPOs don’t have the resources (e.g., financial, technical knowledge and expertise) to invest in building/refining data structure/systems 
+* Limited data sharing across organizations/sectors
 
 
 ## Why 
 Reasons why NPOs would consider using a shared data model:
-* Interchangeability
-* Blueprint for scalable solutions 
-* Minimizing rework 
-* Empowering smaller / newer orgs 
+* Minimize rework and duplication of effort
+* Foster interchangeability 
+* Schema only is advantageous b/c it's lower risk, offers easier maintenance, establishes a good “ground floor” (i.e., foundation) upon which to further build out data process/systems   
+* Create a blueprint for scalable solutions 
+* Empowers smaller / newer organizations that may not have extensive resources by reducing the cost of implementing new  
+* Unlock new innovation, greater efficiency, and promotes more stickiness (i.e, use) of Salesforce tools
