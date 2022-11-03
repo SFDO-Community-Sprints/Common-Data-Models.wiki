@@ -3,6 +3,7 @@ Nonprofit Organizations (NPOs) use many of the same data structures and models. 
 
 
 ## Why 
+Reasons why NPOs would consider using a shared data model:
 * Interchangeability
 * Blueprint for scalable solutions 
 * Minimizing rework 
