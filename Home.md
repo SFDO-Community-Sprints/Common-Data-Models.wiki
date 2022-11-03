@@ -17,7 +17,7 @@ Each Repo will be created from a [template](https://github.com/SFDO-Community-Sp
 ### Common Data Models Directory:
 * **Application CDM** - If your organization needs to track Applications you receive from partner organizations or from constituents you can make use of this Application Common Data Model and customize it to your needs! The basic structure is here to track Applications and any related Application Requirements.
 
-* **Next Item **
+* **Placeholder - Next Item **
 
 
 
