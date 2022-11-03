@@ -9,7 +9,7 @@
 ### Through Metecho
 ### Process and Governance 
 
-Common Data Models are Open-Source standardized extensible data schemas that include entities, attributes, semantic metadata, and relationships. While Open-Source, we try to maximize accessibility by making it an Unlocked Package. When contributing to Common Data Models, the project follow a governance process to ensure it meets all standards.
+Common Data Models are Open-Source standardized extensible data schemas that include entities, attributes, semantic metadata, and relationships. While Open-Source, these models try to maximize accessibility by making it an Unlocked Package. When contributing to Common Data Models, the project follow a governance process to ensure it meets all standards.
 
 #### Design-Driven Development
 1. Any new Data Model or changes to an existing Data Model will have to go through a review process before being approved for development. 
