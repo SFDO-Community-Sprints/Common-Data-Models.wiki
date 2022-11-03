@@ -6,9 +6,9 @@
 
 ## Why 
 Reasons why NPOs would consider using a shared data model:
-* Minimize rework and duplication of effort
-* Foster interchangeability 
-* Schema only is advantageous b/c it's lower risk, offers easier maintenance, establishes a good “ground floor” (i.e., foundation) upon which to further build out data process/systems   
-* Create a blueprint for scalable solutions 
+* Minimize rework
+* Foster interchangeability and exchange of data across organizations working in related fields 
+* Schema only guidance is lower risk, offers easier maintenance, establishes a good “ground floor” (i.e., foundation) upon which to further build out data process/systems   
 * Empowers smaller / newer organizations that may not have extensive resources by reducing the cost of implementing new  
+* Create a blueprint for scalable solutions 
 * Unlock new innovation, greater efficiency, and promotes more stickiness (i.e, use) of Salesforce tools
