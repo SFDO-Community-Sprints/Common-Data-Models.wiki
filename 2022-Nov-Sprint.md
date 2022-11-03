@@ -11,4 +11,8 @@ Jenn Carneiro | Participant | jenncarneiro | Common Data Model
 Krishna Vegiraju | Participant | krisvarma| Common Data Model
 Christine Vendikos | Participant | cvendikos | Common Data Model
 Don Miller | Participant | Donmill7 | Common Data Model
-Shahrzad (Nina) Motie | Participant | nina.motie | Common Data Model
+Shahrzad (Nina) Motie | Participant | ninamotie | Common Data Model
+
+* Landed on creating an example CDM focusing on ‘applications’ functionality
+* Began building out GitHub
+* Brainstormed strategies for building greater interest and participation in CDM efforts
