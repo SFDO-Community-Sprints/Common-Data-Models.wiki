@@ -11,7 +11,7 @@
 
 We will have a separate repo for each CDM so that they can be separately maintained and installed.
 
-Each Repo will be created from a template.
+Each Repo will be created from a [template](https://github.com/SFDO-Community-Sprints/Common-Data-Models/wiki/Data-Model-Template).
 
 
 ### Common Data Models Directory:
